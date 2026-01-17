@@ -1,0 +1,50 @@
+2026-01-17 17:51:29 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 18:56:49 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 18:57:12 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 18:57:12 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 18:57:12 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:03:33 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:03:34 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:04:12 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 20:04:12 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:28:06 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:28:06 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:28:24 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:28:24 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:28:57 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 20:28:57 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:32:25 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:32:26 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:32:55 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 20:32:55 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:33:15 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:33:16 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:33:59 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 20:33:59 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:34:18 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:34:18 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:35:02 - urban_intelligence.main - INFO - Shutting down Urban Intelligence Platform...
+2026-01-17 20:35:02 - urban_intelligence.main - INFO - Database connections closed
+2026-01-17 20:35:50 - urban_intelligence.main - INFO - Starting Urban Intelligence Platform...
+2026-01-17 20:35:51 - urban_intelligence.main - INFO - Database initialized successfully
+2026-01-17 20:36:13 - urban_intelligence.auth_service - INFO - Starting registration for email: admin@test.com
+2026-01-17 20:36:15 - urban_intelligence.auth_service - INFO - New user registered: admin@test.com with role UserRole.ADMIN
+2026-01-17 20:36:15 - urban_intelligence.auth_api - INFO - User registered via API: admin@test.com
+2026-01-17 20:36:46 - urban_intelligence.auth_service - INFO - Starting registration for email: admin2@test.com
+2026-01-17 20:36:47 - urban_intelligence.auth_service - INFO - New user registered: admin2@test.com with role UserRole.ADMIN
+2026-01-17 20:36:47 - urban_intelligence.auth_api - INFO - User registered via API: admin2@test.com
+2026-01-17 20:37:31 - urban_intelligence.auth_service - INFO - User authenticated successfully: admin@test.com
+2026-01-17 20:37:31 - urban_intelligence.auth_api - INFO - User logged in via API: admin@test.com
+2026-01-17 20:37:50 - urban_intelligence.auth_service - INFO - Starting registration for email: admin@urban.ai
+2026-01-17 20:37:51 - urban_intelligence.auth_service - INFO - New user registered: admin@urban.ai with role UserRole.ADMIN
+2026-01-17 20:37:51 - urban_intelligence.auth_api - INFO - User registered via API: admin@urban.ai
+2026-01-17 20:37:53 - urban_intelligence.auth_service - INFO - Starting registration for email: john@citizen.com
+2026-01-17 20:37:53 - urban_intelligence.auth_service - INFO - New user registered: john@citizen.com with role UserRole.CITIZEN
+2026-01-17 20:37:53 - urban_intelligence.auth_api - INFO - User registered via API: john@citizen.com
+2026-01-17 20:37:56 - urban_intelligence.auth_service - INFO - User authenticated successfully: admin@urban.ai
+2026-01-17 20:37:56 - urban_intelligence.auth_api - INFO - User logged in via API: admin@urban.ai
+2026-01-17 20:38:00 - urban_intelligence.auth_service - INFO - Starting registration for email: admin@urban.ai
+2026-01-17 20:38:00 - urban_intelligence.main - ERROR - API Exception: Email already registered
+2026-01-17 20:38:02 - urban_intelligence.main - ERROR - Validation Error: [{'type': 'string_too_short', 'loc': ('body', 'password'), 'msg': 'String should have at least 8 characters', 'input': 'weak', 'ctx': {'min_length': 8}, 'url': 'https://errors.pydantic.dev/2.5/v/string_too_short'}]
+2026-01-17 20:38:04 - urban_intelligence.auth_service - WARNING - Invalid password attempt for user: admin@urban.ai
+2026-01-17 20:38:04 - urban_intelligence.main - ERROR - API Exception: Invalid email or password
